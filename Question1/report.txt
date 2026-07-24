@@ -1,0 +1,9 @@
+Submission Processing Report
+============================
+Source directory         : submissions
+Backup directory         : backup_unique
+Files processed          : 3
+Duplicate files          : 1
+Unique files backed up   : 2
+Duplicate details        : duplicates.txt
+Error log                : errors.log

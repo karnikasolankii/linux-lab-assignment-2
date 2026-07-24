@@ -1,0 +1,10 @@
+===== COMPLETE APPLICATION LOG =====
+INFO Server started successfully
+WARNING Disk usage is high
+ERROR Database connection failed
+INFO Retrying database connection
+ERROR Authentication service unavailable
+
+===== ERROR REPORT =====
+ERROR Database connection failed
+ERROR Authentication service unavailable

@@ -1,0 +1,15 @@
+Question 5: Vim Crash Recovery Demonstration
+
+1. Vim version was checked successfully.
+2. Recovery-related settings were inspected:
+   - swapfile
+   - backup
+   - writebackup
+   - undofile
+3. The recovery command used was:
+   vim -r config.conf
+4. Hidden files were checked using:
+   ls -la
+5. Vim registers were inspected using:
+   :registers
+6. Backup and persistent undo options were demonstrated.

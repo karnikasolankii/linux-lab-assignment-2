@@ -1,0 +1,70 @@
+Output for Command 1: 
+/Users/karnikasolanki/Downloads/linux_lab_assignment/Question1
+
+.
+./screenshots
+./explanation.md
+./commands.md
+./backup_unique
+./backup_unique/student2
+./backup_unique/student2/assignment.txt
+./backup_unique/student3
+./backup_unique/student3/assignment.txt
+./report.txt
+./duplicates.txt
+./submissions
+./submissions/student2
+./submissions/student2/assignment.txt
+./submissions/student3
+./submissions/student3/assignment.txt
+./submissions/student1
+./submissions/student1/assignment.txt
+./errors.log
+./duplicate_backup.sh
+./output.txt
+
+Output for Command 2: 
+-rwxr-xr-x@ 1 karnikasolanki  staff  2829 Jul 24 21:31 duplicate_backup.sh
+
+Output for Command 3: 
+submissions/student1/assignment.txt
+submissions/student2/assignment.txt
+submissions/student3/assignment.txt
+
+Operating Systems Assignment
+Operating Systems Assignment
+Different Assignment Content
+
+Output for Command 4:
+Submission Processing Report
+============================
+Source directory : submissions
+Backup directory : backup_unique
+Files processed : 3
+Duplicate files : 1
+Unique files backed up : 2
+
+Output for Command 5:
+Submission Processing Report
+============================
+Source directory         : submissions
+Backup directory         : backup_unique
+Files processed          : 3
+Duplicate files          : 1
+Unique files backed up   : 2
+Duplicate details        : duplicates.txt
+Error log                : errors.log
+
+Output for Command 6:
+submissions/student1/assignment.txt is a duplicate of submissions/student2/assignment.txt
+
+Output for Command 7: 
+backup_unique/student2/assignment.txt
+backup_unique/student3/assignment.txt
+
+Operating Systems Assignment
+
+Different Assignment Content
+
+Output for Command 8: 
+0 errors.log

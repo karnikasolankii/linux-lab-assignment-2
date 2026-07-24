@@ -1,0 +1,5 @@
+INFO Server started successfully
+WARNING Disk usage is high
+ERROR Database connection failed
+INFO Retrying database connection
+ERROR Authentication service unavailable

@@ -1,0 +1,1 @@
+submissions/student1/assignment.txt is a duplicate of submissions/student2/assignment.txt

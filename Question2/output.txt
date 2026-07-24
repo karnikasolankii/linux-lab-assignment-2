@@ -1,0 +1,37 @@
+Output for Command 1:
+No output means successful here
+
+Output for Command 2:
+Child 1 started. PID = 50127
+Child 2 started. PID = 50128
+Child 2 is simulating an unresponsive process...
+Child 3 started. PID = 50129
+Child 1 completed successfully.
+Child 3 completed successfully.
+
+Parent checking child processes...
+SIGTERM sent to Child 2.
+
+All child processes finished.
+Zombie processes successfully prevented.
+
+Output for Command 3:
+no output
+
+Output for Command 4:
+Child 1 started. PID = 50577
+Child 1 completed successfully.
+Child 3 started. PID = 50579
+Child 3 completed successfully.
+
+Parent checking child processes...
+SIGTERM sent to Child 2.
+
+All child processes finished.
+Zombie processes successfully prevented.
+
+
+
+
+
+

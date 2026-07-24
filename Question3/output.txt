@@ -1,0 +1,10 @@
+Three employee records were written successfully.
+Employee record 2 was updated successfully.
+
+Retrieved Employee Record
+-------------------------
+ID     : 102
+Name   : Meera
+Salary : 60000.00
+
+File descriptor closed successfully.
